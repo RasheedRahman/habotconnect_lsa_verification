@@ -1,0 +1,29 @@
+name: habotconnect_lsa_verification
+description: "HabotConnect - LSA Profile Verification screen (assessment build). Stateless 'Byt' UI + fail-closed submission service."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core packages required by this assessment build:
+  # - http: real POST of the JSON payload to the mock endpoint (httpbin.org).
+  # - uuid: fresh v4 UUID per request, sent as the `trace_id` header.
+  # - crypto: SHA-256 of the payload bytes, sent as the `logic_hash` header.
+  http: ^1.2.0
+  uuid: ^4.4.0
+  crypto: ^3.0.3
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
